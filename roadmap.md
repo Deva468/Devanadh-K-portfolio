@@ -1,13 +1,8 @@
-Roadmap is complete — all tasks from the uploaded prompt and the follow-up message are done and verified. See chat summary.
-
-## From uploaded prompt (done)
-- [x] 5 internships from resume; About Me text; CGPA 8.14 up to 6th semester
-- [x] Skills replaced with 9 resume-based categories; standalone Japanese box removed
-- [x] New resume PDF wired to every download/view button
-- [x] Certificates added; hero badges incl. Japanese Learner; GitHub fixed
-
-## From follow-up message (done)
-- [x] LinkedIn → devanandh-k-csa (Hero + Footer)
-- [x] 3 more certificates added (AMD AI Academy, PrepInsta Ethical Hacking, Cursa Software Testing)
-- [x] OASIS internship card links the Pizza Delivery System live app + extra bullet lines
-- [x] Transformer-Based Static Code Analysis moved to a dedicated Final Year Project section
+## Latest continuation
+- [ ] Apply updated profile headline and About Me copy across the hero and profile sections.
+- [ ] Remove outdated CEH-in-progress and Japanese N4 references from portfolio content.
+- [ ] Add CEH v13 as a prominent completed credential; add the provided HackFront and Deloitte certificates and the specified carousel entries.
+- [ ] Update Japanese learning details to NAT-TEST 5Q preparation and JLPT N3 certification goal.
+- [ ] Expand the existing CoreDesk project card to distinguish its original MERN platform from the later RAG/MCP chatbot integration.
+- [ ] Replace the resume only after the user resolves the conflict between the uploaded PDF and the new profile requirements.
+- [ ] Verify changed sections, certificate links, and project build status.
