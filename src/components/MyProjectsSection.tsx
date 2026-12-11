@@ -1,13 +1,31 @@
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
-import { ExternalLink, Shield, Lock, Database, Languages } from "lucide-react";
+import { Check, ExternalLink, Shield, Lock, Database, Languages } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
-const myProjects = [
+type PortfolioProject = {
+  title: string;
+  description: string;
+  features?: string[];
+  tags: string[];
+  icon: LucideIcon;
+  link: string;
+};
+
+const myProjects: PortfolioProject[] = [
   {
-    title: "CoreDesk – IT Service Desk Platform",
+    title: "CoreDesk – AI-Powered IT Service Desk Platform",
     description:
-      "A full-stack IT service desk ticketing platform built on the MERN stack with ticket tracking, triaging, assigning, and resolving workflows, real-time analytics, user authentication, and REST API CRUD operations backed by MongoDB (Mongoose).",
-    tags: ["MongoDB", "Express.js", "React.js", "Node.js", "MERN"],
+      "Original platform: a MERN stack service desk with user authentication and ticket management for raising, tracking, assigning, and resolving support requests. Later AI integration: an AI-powered chatbot using RAG for knowledge-based responses and MCP to connect with available service desk tools and operations.",
+    features: [
+      "MERN stack-based service desk platform",
+      "User authentication and ticket management",
+      "Raise, track, and manage IT support tickets",
+      "AI-powered chatbot integration added later",
+      "RAG-based knowledge retrieval and responses",
+      "MCP connections to available service desk tools and operations",
+    ],
+    tags: ["MongoDB", "Express.js", "React.js", "Node.js", "RAG", "MCP"],
     icon: Database,
     link: "https://coredesk-support-dk.vercel.app/signup",
   },
@@ -83,6 +101,16 @@ const MyProjectsSection = () => {
                     <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
                       {project.description}
                     </p>
+                    {project.features && (
+                      <ul className="mb-4 grid gap-2 sm:grid-cols-2">
+                        {project.features.map((feature) => (
+                          <li key={feature} className="flex items-start gap-2 text-xs leading-relaxed text-muted-foreground">
+                            <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" />
+                            <span>{feature}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                     <div className="flex flex-wrap gap-2">
                       {project.tags.map((tag) => (
                         <span

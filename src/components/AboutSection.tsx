@@ -33,17 +33,41 @@ const AboutSection = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              <p className="text-muted-foreground leading-relaxed mb-6">
-                Final-year B.E. Computer Science (Cyber Security) student and aspiring
-                MERN Stack Developer. I have completed five internships and built four
-                deployed projects using React.js, Node.js, Express.js, and MongoDB,
-                including CoreDesk, a full-stack IT service desk platform. With a cyber
-                security background, I build secure and responsive web applications, and
-                I am preparing for the CEH certification. I am also learning Japanese,
-                currently preparing for NAT-TEST 5Q and working toward N4 level
-                (NAT-TEST 4Q). Open to fresher roles in Full Stack Development and Cyber
-                Security.
-              </p>
+              <div className="space-y-4 text-muted-foreground leading-relaxed">
+                <p>
+                  Final-year B.E. Computer Science and Engineering (Cyber Security) student
+                  with an interest in Junior Software Development, Quality Assurance (QA)
+                  Testing, and Japanese IT opportunities.
+                </p>
+                <p>
+                  I have completed five internships and built four deployed projects using
+                  React.js, Node.js, Express.js, and MongoDB.
+                </p>
+                <p>
+                  One of my key projects is CoreDesk, a full-stack IT Service Desk platform
+                  that helps users raise and track IT support tickets. I later integrated an
+                  AI-powered chatbot with Retrieval-Augmented Generation (RAG) and Model
+                  Context Protocol (MCP) capabilities to retrieve relevant knowledge and
+                  assist with ticket-related operations.
+                </p>
+                <p>
+                  With a background in Cyber Security, I focus on building secure and
+                  responsive web applications. I am a{" "}
+                  <strong className="font-semibold text-foreground">Certified Ethical Hacker (CEH)</strong>.
+                </p>
+                <p>
+                  Additionally, I am learning Japanese and preparing for <strong className="font-semibold text-foreground">NAT-TEST 5Q</strong>.
+                  My long-term goal is to progress to <strong className="font-semibold text-foreground">JLPT N3</strong> and obtain the
+                  corresponding certification. I am interested in Japanese Full Stack
+                  Development and Localization Testing, including Japanese-language
+                  application testing, UI consistency, functionality, and language accuracy.
+                </p>
+                <p>
+                  I am actively seeking fresher opportunities in Junior Software Development
+                  and QA Testing, as well as Japanese IT roles involving Full Stack
+                  Development and Localization Testing.
+                </p>
+              </div>
 
               <div className="flex flex-wrap gap-4 mt-4">
                 <span className="text-sm text-muted-foreground hover:text-primary transition-colors cursor-default">

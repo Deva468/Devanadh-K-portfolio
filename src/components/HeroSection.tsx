@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { ArrowDown, Download, Shield, Palette, Github, Linkedin, Code, Languages } from "lucide-react";
+import resumeAsset from "@/assets/Devanandh_K_Resume.pdf.asset.json";
 
 const HeroSection = () => {
   return (
@@ -23,9 +24,9 @@ const HeroSection = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
           >
-            <Badge variant="outline" className="mb-6 border-primary/30 text-primary animate-pulse-glow">
-              <Shield className="w-3 h-3 mr-1" />
-              Aspiring MERN Stack Developer | Cyber Security
+            <Badge variant="outline" className="mb-6 max-w-full whitespace-normal border-primary/30 py-2 text-left leading-relaxed text-primary animate-pulse-glow">
+              <Shield className="mr-1 mt-0.5 h-3 w-3 shrink-0" />
+              Final Year B.E. CSE (Cyber Security) Student | Aspiring Junior Software Developer | Aspiring QA Tester | Certified Ethical Hacker (CEH) | Japanese Language Learner | Japanese Full Stack Development & Localization Testing
             </Badge>
           </motion.div>
 
@@ -40,9 +41,9 @@ const HeroSection = () => {
             transition={{ delay: 0.5 }}
             className="text-muted-foreground text-lg mb-8 max-w-lg"
           >
-            Final-year B.E. CSE (Cyber Security) student and aspiring MERN Stack
-            Developer — building secure, responsive web applications while preparing
-            for the CEH certification and learning Japanese.
+            Final-year B.E. CSE (Cyber Security) student with interests in junior
+            software development, QA testing, and Japanese IT opportunities. I am a
+            Certified Ethical Hacker and currently preparing for NAT-TEST 5Q.
           </motion.p>
 
           <motion.div
@@ -57,7 +58,7 @@ const HeroSection = () => {
               </a>
             </Button>
             <Button variant="outline" size="lg" asChild className="group">
-              <a href="/Devanandh_K_Resume.pdf" download="Devanandh_K_Resume.pdf">
+              <a href={resumeAsset.url} download="Devanandh_K_Resume.pdf">
                 <Download className="mr-2 w-4 h-4 group-hover:scale-110 transition-transform" /> Download Resume
               </a>
             </Button>
@@ -127,7 +128,7 @@ const HeroSection = () => {
             >
               <div className="flex items-center gap-2 text-sm">
                 <Code className="w-4 h-4 text-primary" />
-                <span className="text-foreground">MERN Developer</span>
+                <span className="text-foreground">Software Developer</span>
               </div>
             </motion.div>
 

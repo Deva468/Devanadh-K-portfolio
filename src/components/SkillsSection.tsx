@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
-import { Code, Wrench, Sparkles, BookOpen, Database, Server, Palette, Layers, GitBranch } from "lucide-react";
+import { Code, Wrench, Sparkles, BookOpen, Database, Server, Palette, Layers, GitBranch, Languages } from "lucide-react";
 import { useState } from "react";
 
 const skillCategories = [
@@ -28,6 +28,15 @@ const skillCategories = [
     title: "Cyber Security",
     icon: BookOpen,
     skills: ["Network Security", "Web Security", "Vulnerability Assessment", "Ethical Hacking Fundamentals"],
+  },
+  {
+    title: "Japanese Language Learning",
+    icon: Languages,
+    skills: [
+      "Current preparation: NAT-TEST 5Q",
+      "Long-term goal: JLPT N3 Certification",
+      "Progress from beginner level to N3 and obtain the certification",
+    ],
   },
   {
     title: "Security Tools",

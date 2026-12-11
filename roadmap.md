@@ -6,3 +6,4 @@
 - [ ] Expand the existing CoreDesk project card to distinguish its original MERN platform from the later RAG/MCP chatbot integration.
 - [ ] Replace the resume only after the user resolves the conflict between the uploaded PDF and the new profile requirements.
 - [ ] Verify changed sections, certificate links, and project build status.
+- [ ] Use the newly uploaded Software Developer resume and finish all requested changes in this session.
