@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Download, Eye, GraduationCap, Briefcase, Code, Award } from "lucide-react";
-import resumeAsset from "@/assets/Devanandh_K_Resume.pdf.asset.json";
 import {
   Dialog,
   DialogContent,
@@ -28,7 +27,7 @@ const ResumeSection = () => {
 
           <div className="flex flex-wrap gap-4 mb-10">
             <Button asChild size="lg">
-              <a href={resumeAsset.url} download="Devanandh_K_Resume.pdf">
+              <a href="/Devanandh_K_Resume.pdf" download="Devanandh_K_Resume.pdf">
                 <Download className="w-4 h-4 mr-2" /> Download Resume
               </a>
             </Button>
@@ -43,7 +42,7 @@ const ResumeSection = () => {
                   <DialogTitle className="text-xl">Devanandh K — Resume</DialogTitle>
                 </DialogHeader>
                 <iframe
-                  src={`${resumeAsset.url}#toolbar=0`}
+                  src="/Devanandh_K_Resume.pdf#toolbar=0"
                   title="Devanandh K — Resume"
                   className="w-full h-[70vh] rounded-lg bg-background"
                 />

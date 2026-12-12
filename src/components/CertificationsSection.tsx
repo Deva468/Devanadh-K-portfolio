@@ -22,22 +22,20 @@ import certKaspersky from "@/assets/cert-kaspersky.jpg";
 import certAmd from "@/assets/cert-amd.jpg";
 import certPrepinsta from "@/assets/cert-prepinsta.jpg";
 import certCursaTesting from "@/assets/cert-cursa-testing.jpg";
-import cehCertificate from "@/assets/ceh-certificate.pdf.asset.json";
-import certHackfront from "@/assets/cert-hackfront.jpg.asset.json";
-import certDeloitte from "@/assets/cert-deloitte.png.asset.json";
 
 type CertificateItem = {
   src?: string;
   provider?: string;
   title?: string;
+  detail?: string;
   alt: string;
 };
 
 const certificates: CertificateItem[] = [
   { src: certOasisCompletion, alt: "OASIS Infobyte - Web Development and Designing Internship Completion" },
   { src: certOasisStar, alt: "OASIS Infobyte - Star Performer of AICTE Internship" },
-  { src: certHackfront.url, alt: "HackFront India Edition 01, 2026 - Certificate of Participation" },
-  { src: certDeloitte.url, alt: "Deloitte Cyber Job Simulation - Certificate of Completion" },
+  { src: "/certificates/hackfront-india.jpg", alt: "HackFront India Edition 01, 2026 - Certificate of Participation" },
+  { src: "/certificates/deloitte-cyber-job-simulation.png", alt: "Deloitte Cyber Job Simulation - Certificate of Completion" },
   { src: certAmd, alt: "AMD AI Academy - Kubernetes on AMD Instinct GPUs, From Zero to AI Inference" },
   { src: certPrepinsta, alt: "PrepInsta - Ethical Hacking Course Completion" },
   { src: certCursaTesting, alt: "Cursa - Software Testing for Beginners" },
@@ -45,8 +43,8 @@ const certificates: CertificateItem[] = [
 
   { src: certNexaura, alt: "NEXAURA'26 - Mind Maze Appreciation, New Prince Shri Bhavani College" },
   { src: certCisco, alt: "Cisco Networking Academy - Introduction to Cybersecurity" },
-  { provider: "Microsoft Learn", title: "Azure Fundamentals", alt: "Microsoft Learn - Azure Fundamentals modules" },
-  { provider: "Coursera", title: "Software Testing", alt: "Coursera - Software Testing" },
+  { provider: "Microsoft Learn", title: "Azure Fundamentals", detail: "Cloud Computing · Benefits of Cloud Services", alt: "Microsoft Learn - Azure Fundamentals modules" },
+  { provider: "Coursera", title: "Software Testing", detail: "Course completion", alt: "Coursera - Software Testing" },
   { src: certCursa, alt: "Cursa - Principles of Management Course Completion" },
   { src: certKaspersky, alt: "Kaspersky CTF - Participation" },
   { src: certEkhie, alt: "Ekhie Business Solutions - Web Developer Internship" },
@@ -94,7 +92,7 @@ const CertificationsSection = () => {
               <p className="mt-1 text-sm text-muted-foreground">Professional cybersecurity certification</p>
             </div>
             <Button asChild variant="outline" className="shrink-0">
-              <a href={cehCertificate.url} target="_blank" rel="noopener noreferrer">
+              <a href="/certificates/ceh-v13-certificate.pdf" target="_blank" rel="noopener noreferrer">
                 View Certificate <ExternalLink className="ml-2 h-4 w-4" />
               </a>
             </Button>
@@ -114,9 +112,10 @@ const CertificationsSection = () => {
               {cert.src ? (
                 <img src={cert.src} alt={cert.alt} className="h-full w-full object-contain" loading="lazy" />
               ) : (
-                <div className="flex h-full flex-col justify-center px-6 py-5">
+                <div className="flex h-full flex-col justify-center border-l-4 border-primary bg-gradient-to-br from-card to-primary/5 px-6 py-5">
                   <p className="mb-2 text-sm font-semibold text-primary">{cert.provider}</p>
                   <p className="text-xl font-bold text-foreground">{cert.title}</p>
+                  <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{cert.detail}</p>
                 </div>
               )}
             </div>

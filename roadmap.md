@@ -7,3 +7,4 @@
 - [ ] Replace the resume only after the user resolves the conflict between the uploaded PDF and the new profile requirements.
 - [ ] Verify changed sections, certificate links, and project build status.
 - [ ] Use the newly uploaded Software Developer resume and finish all requested changes in this session.
+- [ ] Fix the reported blank new certificate entries, oversized hero headline, resume CDN 404, and About section column balance; confirm the portfolio URL target.

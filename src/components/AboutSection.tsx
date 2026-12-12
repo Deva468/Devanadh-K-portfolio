@@ -26,7 +26,7 @@ const AboutSection = () => {
           </h2>
           <div className="w-16 h-1 shimmer-line rounded mb-8" />
 
-          <div className="grid md:grid-cols-2 gap-10">
+          <div className="grid gap-10">
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -98,7 +98,7 @@ const AboutSection = () => {
                 </CardContent>
               </Card>
 
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
                 {stats.map((stat, i) => (
                   <motion.div
                     key={stat.label}

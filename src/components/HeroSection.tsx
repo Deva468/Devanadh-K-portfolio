@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { ArrowDown, Download, Shield, Palette, Github, Linkedin, Code, Languages } from "lucide-react";
-import resumeAsset from "@/assets/Devanandh_K_Resume.pdf.asset.json";
 
 const HeroSection = () => {
   return (
@@ -25,8 +24,8 @@ const HeroSection = () => {
             transition={{ delay: 0.3 }}
           >
             <Badge variant="outline" className="mb-6 max-w-full whitespace-normal border-primary/30 py-2 text-left leading-relaxed text-primary animate-pulse-glow">
-              <Shield className="mr-1 mt-0.5 h-3 w-3 shrink-0" />
-              Final Year B.E. CSE (Cyber Security) Student | Aspiring Junior Software Developer | Aspiring QA Tester | Certified Ethical Hacker (CEH) | Japanese Language Learner | Japanese Full Stack Development & Localization Testing
+              <Shield className="mr-1 h-3 w-3 shrink-0" />
+              Aspiring Software Developer | Aspiring QA Tester | Aspiring SOC Analyst
             </Badge>
           </motion.div>
 
@@ -58,7 +57,7 @@ const HeroSection = () => {
               </a>
             </Button>
             <Button variant="outline" size="lg" asChild className="group">
-              <a href={resumeAsset.url} download="Devanandh_K_Resume.pdf">
+              <a href="/Devanandh_K_Resume.pdf" download="Devanandh_K_Resume.pdf">
                 <Download className="mr-2 w-4 h-4 group-hover:scale-110 transition-transform" /> Download Resume
               </a>
             </Button>
