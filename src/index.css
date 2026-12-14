@@ -88,6 +88,12 @@
   }
 }
 
+@layer components {
+  .site-container {
+    @apply mx-auto w-full max-w-[1440px] px-5 sm:px-7 lg:px-10 2xl:px-12;
+  }
+}
+
 @layer base {
   * {
     @apply border-border;
@@ -134,12 +140,10 @@ html {
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary) / 0.7), hsl(var(--primary)));
-  background-size: 200% 200%;
+  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary) / 0.78));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  animation: gradient-shift 4s ease infinite;
 }
 
 /* Floating animation */
@@ -163,7 +167,7 @@ html {
 }
 
 .animate-pulse-glow {
-  animation: pulse-glow 3s ease-in-out infinite;
+  animation: pulse-glow 4s ease-in-out infinite;
 }
 
 /* Shimmer effect */
@@ -173,9 +177,7 @@ html {
 }
 
 .shimmer-line {
-  background: linear-gradient(90deg, hsl(var(--primary)) 0%, hsl(var(--primary) / 0.6) 50%, hsl(var(--primary)) 100%);
-  background-size: 200% 100%;
-  animation: shimmer 3s ease-in-out infinite;
+  background: linear-gradient(90deg, hsl(var(--primary)), hsl(var(--primary) / 0.62));
 }
 
 /* Interactive card tilt on hover */
@@ -183,8 +185,8 @@ html {
   transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 .card-interactive:hover {
-  transform: translateY(-6px) scale(1.02);
-  box-shadow: 0 20px 40px -15px hsl(var(--primary) / 0.25);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px -18px hsl(var(--primary) / 0.32);
 }
 
 /* Underline grow effect */
@@ -246,5 +248,20 @@ html {
   animation: marquee-left 30s linear infinite;
 }
 .animate-marquee-fast {
-  animation: marquee-left 20s linear infinite;
+  animation: marquee-left 34s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
 }
